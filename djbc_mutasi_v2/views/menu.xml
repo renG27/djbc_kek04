@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- <menuitem id="djbc_laporan_mutasi_v2" name="Mutasi *" parent="djbc.djbc_laporan"
+			  action="mutasiwizardv2_action" sequence="30" groups="djbc.group_djbc_user"/> -->
+    
+    <record id="mutasiwizardv2_action_bahan_baku" model="ir.actions.act_window">
+        <field name="name">Mutasi: Bahan Baku &amp; Penolong</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">djbc.mutasiwizardv2</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="djbc_mutasi_v2.mutasiwizardv2_form"/>
+        <field name="target">new</field>
+        <field name="context">{
+            'default_djbc_category_id': 1 
+        }</field>
+    </record>
+
+    <record id="mutasiwizardv2_action_hasil_produksi" model="ir.actions.act_window">
+        <field name="name">Mutasi: Hasil Produksi</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">djbc.mutasiwizardv2</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="djbc_mutasi_v2.mutasiwizardv2_form"/>
+        <field name="target">new</field>
+        <field name="context">{
+            'default_djbc_category_id': 2
+        }</field>
+    </record>
+
+    <record id="mutasiwizardv2_action_sisa_scrap" model="ir.actions.act_window">
+        <field name="name">Mutasi: Sisa/Scrap</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">djbc.mutasiwizardv2</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="djbc_mutasi_v2.mutasiwizardv2_form"/>
+        <field name="target">new</field>
+        <field name="context">{
+            'default_djbc_category_id': 3
+        }</field>
+    </record>
+
+    <record id="mutasiwizardv2_action_mesin" model="ir.actions.act_window">
+        <field name="name">Mutasi: Mesin dan Peralatan</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">djbc.mutasiwizardv2</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="djbc_mutasi_v2.mutasiwizardv2_form"/>
+        <field name="target">new</field>
+        <field name="context">{
+            'default_djbc_category_id': 4
+        }</field>
+    </record>
+
+    <record id="mutasiwizardv2_action_setengah_jadi" model="ir.actions.act_window">
+        <field name="name">Mutasi: Barang Setengah Jadi</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">djbc.mutasiwizardv2</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="djbc_mutasi_v2.mutasiwizardv2_form"/>
+        <field name="target">new</field>
+        <field name="context">{
+            'default_djbc_category_id': 5
+        }</field>
+    </record>
+
+    <menuitem id="djbc_laporan_mutasi_bahan_baku"
+              name="Mutasi Bahan Baku"
+              parent="djbc.djbc_laporan"
+              action="mutasiwizardv2_action_bahan_baku"
+              sequence="31"
+              groups="djbc.group_djbc_user"/>
+
+    <menuitem id="djbc_laporan_mutasi_hasil_produksi"
+              name="Mutasi Hasil Produksi"
+              parent="djbc.djbc_laporan"
+              action="mutasiwizardv2_action_hasil_produksi"
+              sequence="32"
+              groups="djbc.group_djbc_user"/>
+
+    <menuitem id="djbc_laporan_mutasi_sisa_scrap"
+              name="Mutasi Sisa/Scrap"
+              parent="djbc.djbc_laporan"
+              action="mutasiwizardv2_action_sisa_scrap"
+              sequence="33"
+              groups="djbc.group_djbc_user"/>
+
+    <menuitem id="djbc_laporan_mutasi_mesin"
+              name="Mutasi Mesin &amp; Peralatan"
+              parent="djbc.djbc_laporan"
+              action="mutasiwizardv2_action_mesin"
+              sequence="34"
+              groups="djbc.group_djbc_user"/>
+
+    <!-- <menuitem id="djbc_laporan_mutasi_setengah_jadi"
+              name="Mutasi Brg Setengah Jadi"
+              parent="djbc.djbc_laporan"
+              action="mutasiwizardv2_action_setengah_jadi"
+              sequence="35"
+              groups="djbc.group_djbc_user"/> -->
+
+</odoo>
